@@ -5,7 +5,7 @@ A custom web application that allows users to easily create, share, and manage o
 
 Similar to Google Form, real-time response collection. Built with Vue, Node.js/Express and MongoDB for scalability and performance.
 
-This is the front-end source code, the Back-end Repository is available [here](https://github.com/adamalfiansyah/wegodevform-back-end).
+This is the Front-end source code, the Back-end Repository is available [here](https://github.com/adamalfiansyah/wegodevform-back-end).
 
 ### Build Setup
 
